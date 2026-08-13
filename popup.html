@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WorldClock</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🌍 WorldClock</h1>
+      <button id="add-btn" title="Add timezone">＋</button>
+    </header>
+
+    <div id="clocks-grid"></div>
+
+    <!-- Add timezone modal -->
+    <div id="modal" class="modal hidden">
+      <div class="modal-content">
+        <h2>Add Timezone</h2>
+        <input type="text" id="search-input" placeholder="Search city or timezone..." autocomplete="off">
+        <ul id="search-results"></ul>
+        <button id="modal-close" class="btn-secondary">Cancel</button>
+      </div>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
